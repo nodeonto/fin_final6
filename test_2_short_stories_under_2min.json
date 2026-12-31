@@ -1,0 +1,1374 @@
+{
+  "schemaVersion": "2.0",
+  "stories": [
+    {
+      "hookMode": "replace_scene_1",
+      "selectedHookIndex": 0,
+      "audioBed": {
+        "targetLoudnessLufs": -14,
+        "truePeakMaxDbtp": -1.5,
+        "bgmDbUnderVoice": -25.5,
+        "moodArcs": {
+          "hook": "dark_tense_pulse",
+          "setup": "vintage_documentary_strings",
+          "mystery": "investigative_bass_pulse",
+          "twist": "urgent_percussion_riser",
+          "reveal": "market_crash_orchestral_drop",
+          "cta": "calm_editorial_resolve"
+        }
+      },
+      "assetBudgetPolicy": {
+        "targetAvgBeatSec": 3.8,
+        "distinctAssetRatio": 0.62,
+        "maxBrollReuse": 2,
+        "maxCanvasReuse": 3,
+        "minReuseGapRatio": 0.2
+      },
+      "visualStyleAnchor": "35mm Kodachrome documentary realism, early-1990s Mumbai and London overcast lighting, deep indigo shadows and warm bullion tungsten contrast, photorealistic cinema photography",
+      "documentary": {
+        "title": "1991 संकट: जब भारत ने अपना 46.9 टन सोना रातों-रात लंदन भेजा",
+        "titleHinglish": "1991 Crisis: Jab Bharat Ne Apna 46.9 Tonne Sona Raaton-Raat London Bheja",
+        "epic": "india",
+        "pillar": "banking_and_currency",
+        "language": "hi",
+        "yearTag": "1991",
+        "sourceType": "central_bank_record",
+        "sourceRef": "RBI Annual Report 1991-92 & Bank of England Records",
+        "themeId": "dalal_indigo",
+        "voiceProvider": "edge_neural_madhur",
+        "aspectRatio": "16:9",
+        "hookMood": "connection",
+        "summary": "जुलाई 1991 में भारत के पास सिर्फ तीन हफ्ते का विदेशी मुद्रा भंडार बचा था। देश को डिफ़ॉल्ट से बचाने के लिए 46.9 टन सोना गुप्त उड़ानों से लंदन भेजा गया और उसी मोड़ से आर्थिक उदारीकरण शुरू हुआ।",
+        "characters": [
+          "central_bank",
+          "indian_market",
+          "archive_history"
+        ],
+        "conceptBreakdownHi": "भुगतान संतुलन संकट (Balance of Payments Crisis): जब किसी देश के पास तेल और जरूरी आयात के भुगतान के लिए पर्याप्त विदेशी मुद्रा कम पड़ जाती है, तब केंद्रीय बैंक को तरलता जुटाने के लिए स्वर्ण भंडार गिरवी रखना पड़ता है।",
+        "conceptBreakdownHinglish": "Balance of Payments Crisis: Jab kisi desh ke paas zaroori import pay karne ke liye foreign currency nahi bachti, tab central bank ko emergency liquidity ke liye gold reserve pledge karna padta hai.",
+        "realFacts": [
+          "जून 1991 में भारत का विदेशी मुद्रा भंडार घटकर लगभग $1.1 बिलियन रह गया था, जो करीब 3 हफ्ते के आयात के लिए काफी था।",
+          "मई से जुलाई 1991 के बीच भारतीय रिज़र्व बैंक ने कुल 46.9 टन सोना विदेश में गिरवी रखकर लगभग $405 मिलियन का आपातकालीन कर्ज जुटाया।",
+          "24 जुलाई 1991 को ऐतिहासिक आर्थिक सुधार में लाइसेंस राज समाप्त करने और अर्थव्यवस्था खोलने के बड़े कदम उठाए गए।",
+          "दिसंबर 1991 तक भारत ने कर्ज चुकाकर सारा गिरवी रखा सोना वापस अपने स्वामित्व में हासिल कर लिया।"
+        ],
+        "thumbnailConcept": {
+          "preferredStyleId": "f35_gold_vs_ash",
+          "visualScene": "Unmarked brushed gold bullion bars gleaming beside an opened heavy circular steel vault door under dramatic misty beam inside a shadowed emerald obsidian bank chamber",
+          "imagePrompt": "Photorealistic 100mm macro cinema photograph of unmarked brushed 24K gold bullion bars beside a massive opened steel vault door inside a dark emerald obsidian bank chamber, single overhead volumetric spotlight mist, smooth dark negative space on the left for framing, strictly zero text, no words, no letters, no logos.",
+          "headlineHi": "46.9 टन सोना",
+          "headlineHinglish": "46.9 Tonne Sona",
+          "subHookHi": "लंदन क्यों भेजा गया?",
+          "subHookHinglish": "London Kyun Bheja Gaya?",
+          "emotionCue": "connection",
+          "colorScheme": "Deep emerald obsidian shadows, 24K bullion gold rim light, warm amber accents"
+        },
+        "ctaLoopLine": "ऐसे ही तथ्यात्मक भारतीय आर्थिक इतिहास के लिए फाइनेंस की फाइल्स को सब्सक्राइब करें।",
+        "ctaLoopLineHinglish": "Aise hi factual Indian economic history ke liye Finance ki files ko subscribe karein.",
+        "hashtags": [
+          "#FinanceKiFiles",
+          "#1991Crisis",
+          "#RBIGold",
+          "#IndianEconomy",
+          "#EconomicHistory"
+        ],
+        "youtubeTags": [
+          "1991 India Gold Crisis Hindi",
+          "46.9 Tonnes Gold Airlift London",
+          "RBI Gold Pledge 1991 Documentary",
+          "1991 Economic Reforms India",
+          "Finance ki files"
+        ],
+        "seoTitle": "1991 संकट: जब भारत ने अपना 46.9 टन सोना रातों-रात लंदन भेजा | Finance ki files",
+        "seoTitleHinglish": "1991 India 46.9 Tonne Gold Airlift Story | Finance ki files",
+        "seoDescription": "जुलाई 1991 में भारत का विदेशी मुद्रा भंडार सिर्फ तीन हफ्ते का बचा था। जानिए 46.9 टन सोना लंदन भेजने और आर्थिक सुधारों की सच्ची कहानी।",
+        "seoDescriptionHinglish": "July 1991 mein Bharat ke paas sirf 3 hafte ka forex reserve bacha tha. Janiye 46.9 tonne sona London bhejne aur economic reforms ki sacchi kahani.",
+        "chapters": [
+          "00:00 1991: तीन हफ्ते का संकट",
+          "00:16 तेल बिल और एनआरआई निकासी",
+          "00:31 46.9 टन सोना गिरवी का फैसला",
+          "00:47 मुंबई से लंदन गुप्त उड़ानें",
+          "01:02 24 जुलाई 1991 का आर्थिक सुधार",
+          "01:18 दिसंबर में सोने की वापसी"
+        ],
+        "compliance": {
+          "financialDisclaimerHi": "अस्वीकरण: यह डॉक्यूमेंट्री केवल शैक्षणिक और ऐतिहासिक जानकारी के उद्देश्य से बनाई गई है। यह कोई वित्तीय, निवेश, कर या कानूनी सलाह नहीं है। कृपया किसी भी वित्तीय निर्णय से पहले स्वयं शोध करें या पंजीकृत वित्तीय सलाहकार से परामर्श लें।",
+          "financialDisclaimerHinglish": "Disclaimer: Yeh documentary sirf educational aur historical jankari ke liye hai — yeh koi financial, investment, tax ya legal advice nahi hai. Koi bhi financial decision lene se pehle khud research karein ya certified advisor se salah lein.",
+          "syntheticMediaDisclosure": true,
+          "alteredOrSyntheticLabel": "AI-assisted visuals and narration"
+        }
+      },
+      "hooks": [
+        {
+          "mood": "connection",
+          "label": "तीन हफ्ते का संकट (डिफ़ॉल्ट)",
+          "spokenDevanagari": "जुलाई 1991 में भारत का विदेशी मुद्रा भंडार इतना सिमट गया था कि सिर्फ तीन हफ्ते का आयात बाकी था। देश को डिफ़ॉल्ट से बचाने के लिए आधी रात को 46.9 टन सोना लंदन भेजा गया।",
+          "spokenHinglish": "July 1991 mein Bharat ka videshi mudra bhandar itna simat gaya tha ki sirf teen hafte ka aayat baaki tha. Desh ko default se bachane ke liye aadhi raat ko 46.9 tonne sona London bheja gaya.",
+          "onScreenText": "सिर्फ 3 हफ्ते का रिज़र्व और 46.9 टन सोना",
+          "onScreenTextHinglish": "Sirf 3 Hafte Ka Reserve Aur 46.9 Tonne Sona",
+          "highlightWords": [
+            "1991",
+            "46.9",
+            "सोना"
+          ]
+        },
+        {
+          "mood": "question",
+          "label": "क्यों भेजना पड़ा सोना?",
+          "spokenDevanagari": "आखिर एक आज़ाद देश को अपनी इज़्ज़त बचाने के लिए आधी रात को चार्टर्ड विमान से अपना सोना लंदन क्यों भेजना पड़ा? इसकी असली वजह आज भी हर भारतीय के लिए सबक है।",
+          "spokenHinglish": "Aakhir ek aazaad desh ko apni izzat bachane ke liye aadhi raat ko chartered viman se apna sona London kyun bhejna pada? Iski asli wajah aaj bhi har Bharatiya ke liye sabak hai.",
+          "onScreenText": "आधी रात को सोना लंदन क्यों गया?",
+          "onScreenTextHinglish": "Aadhi Raat Ko Sona London Kyun Gaya?",
+          "highlightWords": [
+            "सोना",
+            "लंदन",
+            "सबक"
+          ]
+        },
+        {
+          "mood": "twist",
+          "label": "लाइसेंस राज का अंत",
+          "spokenDevanagari": "जिस दिन भारत ने अपना 46.9 टन सोना विदेश भेजा, उसी संकट ने दशकों पुराने बंद बाज़ार का ताला तोड़ा और आपकी जेब में आज की खुली अर्थव्यवस्था की नींव रखी।",
+          "spokenHinglish": "Jis din Bharat ne apna 46.9 tonne sona videsh bheja, usi sankat ne dashakon purane band bazaar ka tala toda aur aaj ki khuli arthvyavastha ki neev rakhi.",
+          "onScreenText": "संकट जिसने भारत का बाज़ार खोला",
+          "onScreenTextHinglish": "Sankat Jisne Bharat Ka Bazaar Khola",
+          "highlightWords": [
+            "46.9",
+            "सोना",
+            "बाज़ार"
+          ]
+        }
+      ],
+      "scenes": [
+        {
+          "actId": "ACT_1_HOOK",
+          "beatIntent": "SHOCK",
+          "label": "1991: तीन हफ्ते का संकट",
+          "role": "hook",
+          "cropPreset": "full",
+          "narrationDevanagari": "जुलाई 1991 में भारत का विदेशी मुद्रा भंडार इतना सिमट गया था कि सिर्फ तीन हफ्ते का आयात बाकी था। देश को डिफ़ॉल्ट से बचाने के लिए आधी रात को 46.9 टन सोना लंदन भेजा गया।",
+          "narrationHinglish": "July 1991 mein Bharat ka videshi mudra bhandar itna simat gaya tha ki sirf teen hafte ka aayat baaki tha. Desh ko default se bachane ke liye aadhi raat ko 46.9 tonne sona London bheja gaya.",
+          "onScreenCaption": "सिर्फ 3 हफ्ते का रिज़र्व और 46.9 टन सोना",
+          "onScreenCaptionHinglish": "Sirf 3 Hafte Ka Reserve Aur 46.9 Tonne Sona",
+          "captionHighlightWords": [
+            "1991",
+            "46.9",
+            "सोना"
+          ],
+          "characters": [
+            "central_bank",
+            "indian_market"
+          ],
+          "imagePrompt": "Wide 1990s monsoon midnight establishing shot outside neoclassical heritage sandstone central bank colonnades in Mumbai with wet cobblestones reflecting amber security lamps and silent armored transport silhouettes, strictly zero text, no words, no letters, no logos.",
+          "secondaryImagePrompt": "Macro cinematic close-up of unmarked brushed 24K gold bullion bars stacked inside reinforced steel cargo crates on wooden warehouse pallets under low tungsten mist, strictly zero text, no words, no letters, no logos.",
+          "shots": [
+            {
+              "slot": "A",
+              "assetType": "broll_ai",
+              "targetDurationSec": 4.2,
+              "reusePolicy": "cap_2_cross_act",
+              "subjectTag": "mumbai_mint_midnight",
+              "imagePrompt": "Wide 1990s monsoon midnight establishing shot outside neoclassical heritage sandstone central bank colonnades in Mumbai with wet cobblestones reflecting amber security lamps and silent armored transport silhouettes, strictly zero text, no words, no letters, no logos."
+            },
+            {
+              "slot": "B",
+              "assetType": "data_card",
+              "targetDurationSec": 3.8,
+              "reuseGroupId": "card_forex_reserve",
+              "reusePolicy": "cap_2_with_delta",
+              "onScreenDelta": "जून 1991: विदेशी मुद्रा भंडार $1.1 बिलियन (3 हफ्ते शेष)"
+            },
+            {
+              "slot": "C",
+              "assetType": "broll_ai",
+              "targetDurationSec": 4.2,
+              "reusePolicy": "once",
+              "subjectTag": "bullion_pallets",
+              "imagePrompt": "Macro cinematic close-up of unmarked brushed 24K gold bullion bars stacked inside reinforced steel cargo crates on wooden warehouse pallets under low tungsten mist, strictly zero text, no words, no letters, no logos."
+            },
+            {
+              "slot": "D",
+              "assetType": "broll_ai",
+              "targetDurationSec": 3.8,
+              "reusePolicy": "once",
+              "subjectTag": "cargo_tarmac",
+              "imagePrompt": "Moody wide twilight shot of a vintage wide-body cargo aircraft waiting on rain-slicked international airport tarmac under cold sodium floodlights, strictly zero text, no words, no letters, no logos."
+            }
+          ],
+          "audioCues": {
+            "bgmMood": "dark_tense_pulse",
+            "sfxTriggers": [
+              {
+                "type": "bass_drop",
+                "offsetSec": 0,
+                "gainDb": -10
+              },
+              {
+                "type": "whoosh",
+                "offsetSec": 4.2,
+                "gainDb": -14
+              }
+            ],
+            "emphasisWords": [
+              "1991",
+              "46.9 टन",
+              "सोना"
+            ]
+          },
+          "overlays": {
+            "lowerThirds": {
+              "title": "जुलाई 1991: भारत संकट",
+              "subtitle": "विदेशी मुद्रा सिर्फ तीन हफ्ते शेष",
+              "sourceTag": "RBI Records 1991",
+              "startSec": 1.0,
+              "durationSec": 4.5
+            },
+            "dataGraphic": {
+              "type": "line_chart",
+              "title": "विदेशी मुद्रा भंडार ($ Billion)",
+              "unit": "$B",
+              "highlightNote": "सिर्फ 3 हफ्ते का तेल आयात शेष",
+              "durationSec": 5.0,
+              "dataPoints": [
+                {
+                  "label": "1989",
+                  "value": 4.8
+                },
+                {
+                  "label": "1990",
+                  "value": 3.1
+                },
+                {
+                  "label": "जून 91",
+                  "value": 1.1
+                }
+              ]
+            }
+          }
+        },
+        {
+          "actId": "ACT_1_SETUP",
+          "beatIntent": "STORY",
+          "label": "तेल बिल और एनआरआई निकासी",
+          "role": "setup",
+          "cropPreset": "closeup_center",
+          "narrationDevanagari": "खाड़ी युद्ध के कारण कच्चे तेल की कीमत दोगुनी हो गई थी और प्रवासी भारतीयों ने डॉलर निकालना शुरू कर दिया। सत्तर के दशक से चला उधार मॉडल अब अचानक जवाब दे रहा था।",
+          "narrationHinglish": "Khadi yuddh ke kaaran kachche tel ki keemat doguni ho gayi thi aur pravasi Bharatiyon ne dollar nikalna shuru kar diya. Sattar ke dashak se chala udhar model ab achanak jawab de raha tha.",
+          "onScreenCaption": "दोगुना तेल बिल और डॉलर निकासी",
+          "onScreenCaptionHinglish": "Doguna Tel Bill Aur Dollar Nikasi",
+          "captionHighlightWords": [
+            "खाड़ी",
+            "डॉलर",
+            "उधार"
+          ],
+          "characters": [
+            "central_bank",
+            "archive_history"
+          ],
+          "imagePrompt": "Dramatic overcast twilight ocean view of a massive dark crude oil tanker cutting through stormy deep indigo waves with warm deck beacons glowing through sea spray, strictly zero text, no words, no letters, no logos.",
+          "secondaryImagePrompt": "Early-1990s Mumbai Nariman Point stone banking towers shrouded in warm monsoon evening rain with yellow streetlight reflections along empty coastal avenue, strictly zero text, no words, no letters, no logos.",
+          "shots": [
+            {
+              "slot": "A",
+              "assetType": "broll_ai",
+              "targetDurationSec": 4.0,
+              "reusePolicy": "once",
+              "subjectTag": "oil_tanker",
+              "imagePrompt": "Dramatic overcast twilight ocean view of a massive dark crude oil tanker cutting through stormy deep indigo waves with warm deck beacons glowing through sea spray, strictly zero text, no words, no letters, no logos."
+            },
+            {
+              "slot": "B",
+              "assetType": "ledger_canvas",
+              "targetDurationSec": 3.6,
+              "reuseGroupId": "ledger_india_bop",
+              "reusePolicy": "cap_3_with_delta",
+              "onScreenDelta": "संकट कारण: दोगुना तेल आयात बिल + एनआरआई डॉलर निकासी"
+            },
+            {
+              "slot": "C",
+              "assetType": "broll_ai",
+              "targetDurationSec": 3.8,
+              "reusePolicy": "once",
+              "subjectTag": "nariman_rain",
+              "imagePrompt": "Early-1990s Mumbai Nariman Point stone banking towers shrouded in warm monsoon evening rain with yellow streetlight reflections along empty coastal avenue, strictly zero text, no words, no letters, no logos."
+            },
+            {
+              "slot": "D",
+              "assetType": "broll_ai",
+              "targetDurationSec": 3.6,
+              "reusePolicy": "once",
+              "subjectTag": "bank_marble_hall",
+              "imagePrompt": "Austere empty vintage central bank marble hall with tall stone pillars lit by quiet warm brass desk lamps in late afternoon shadows, strictly zero text, no words, no letters, no logos."
+            }
+          ],
+          "audioCues": {
+            "bgmMood": "vintage_documentary_strings",
+            "sfxTriggers": [
+              {
+                "type": "paper_rustle",
+                "offsetSec": 0.5,
+                "gainDb": -13
+              },
+              {
+                "type": "ticker_tick",
+                "offsetSec": 6.0,
+                "gainDb": -12
+              }
+            ],
+            "emphasisWords": [
+              "दोगुनी",
+              "डॉलर",
+              "उधार"
+            ]
+          },
+          "overlays": {
+            "lowerThirds": {
+              "title": "भुगतान संतुलन का दबाव",
+              "subtitle": "तेल आयात बिल और एनआरआई निकासी",
+              "sourceTag": "Economic Survey 1991-92",
+              "startSec": 1.2,
+              "durationSec": 4.2
+            }
+          }
+        },
+        {
+          "actId": "ACT_2_MYSTERY",
+          "beatIntent": "MATH",
+          "label": "46.9 टन सोना गिरवी का फैसला",
+          "role": "mystery",
+          "cropPreset": "detail_zoom",
+          "narrationDevanagari": "अंतरराष्ट्रीय बैंकों ने बिना गारंटी नया कर्ज देने से साफ़ मना कर दिया। तब सरकार ने आरबीआई के खज़ाने से चालीस करोड़ डॉलर जुटाने के लिए 46.9 टन सोना गिरवी रखने का फैसला किया।",
+          "narrationHinglish": "Antarrashtriya bankon ne bina guarantee naya karz dene se saaf mana kar diya. Tab sarkar ne RBI ke khazane se chalis crore dollar jutane ke liye 46.9 tonne sona girvi rakhne ka faisla kiya.",
+          "onScreenCaption": "46.9 टन सोना और $405 Million लोन",
+          "onScreenCaptionHinglish": "46.9 Tonne Sona Aur $405 Million Loan",
+          "captionHighlightWords": [
+            "46.9",
+            "आरबीआई",
+            "गिरवी"
+          ],
+          "characters": [
+            "central_bank",
+            "archive_history"
+          ],
+          "imagePrompt": "Dramatic low-key close-up of heavy circular brushed steel bank vault locking bolts and brass spoke wheel inside deep indigo shadow, shallow depth of field, strictly zero text, no words, no letters, no logos.",
+          "secondaryImagePrompt": "Heavy dark canvas-wrapped reserve transport crates strapped inside a dimly lit vintage stone customs warehouse under single overhead beam, strictly zero text, no words, no letters, no logos.",
+          "shots": [
+            {
+              "slot": "A",
+              "assetType": "broll_ai",
+              "targetDurationSec": 4.2,
+              "reusePolicy": "once",
+              "subjectTag": "vault_wheel_bolts",
+              "imagePrompt": "Dramatic low-key close-up of heavy circular brushed steel bank vault locking bolts and brass spoke wheel inside deep indigo shadow, shallow depth of field, strictly zero text, no words, no letters, no logos."
+            },
+            {
+              "slot": "B",
+              "assetType": "ledger_canvas",
+              "targetDurationSec": 3.8,
+              "reuseGroupId": "ledger_gold_math",
+              "reusePolicy": "once",
+              "onScreenDelta": "आपात गणित: 46.9 टन सोना गिरवी = $405 Million कर्ज"
+            },
+            {
+              "slot": "C",
+              "assetType": "broll_ai",
+              "targetDurationSec": 4.2,
+              "reusePolicy": "once",
+              "subjectTag": "hangar_crates",
+              "imagePrompt": "Heavy dark canvas-wrapped reserve transport crates strapped inside a dimly lit vintage stone customs warehouse under single overhead beam, strictly zero text, no words, no letters, no logos."
+            },
+            {
+              "slot": "D",
+              "assetType": "data_card",
+              "targetDurationSec": 3.8,
+              "reuseGroupId": "card_forex_reserve",
+              "reusePolicy": "cap_2_with_delta",
+              "onScreenDelta": "4 गुप्त किश्तें • कुल $405M तत्काल विदेशी मुद्रा जुटाई"
+            }
+          ],
+          "audioCues": {
+            "bgmMood": "investigative_bass_pulse",
+            "sfxTriggers": [
+              {
+                "type": "gavel",
+                "offsetSec": 0.8,
+                "gainDb": -11
+              },
+              {
+                "type": "paper_rustle",
+                "offsetSec": 5.5,
+                "gainDb": -14
+              }
+            ],
+            "emphasisWords": [
+              "46.9 टन",
+              "चालीस करोड़"
+            ]
+          },
+          "overlays": {
+            "lowerThirds": {
+              "title": "46.9 टन सोना गिरवी",
+              "subtitle": "चार किश्तों में $405 Million लोन",
+              "sourceTag": "RBI Gold Transfer Log",
+              "startSec": 0.8,
+              "durationSec": 4.5
+            },
+            "dataGraphic": {
+              "type": "timeline_callout",
+              "title": "सोना एयरलिफ्ट टाइमलाइन (1991)",
+              "unit": "Tonnes",
+              "highlightNote": "कुल 46.9 टन विदेश भेजा गया",
+              "durationSec": 5.0,
+              "dataPoints": [
+                {
+                  "label": "मई",
+                  "value": 20
+                },
+                {
+                  "label": "जुलाई 4",
+                  "value": 25
+                },
+                {
+                  "label": "जुलाई 18",
+                  "value": 46.9
+                }
+              ]
+            }
+          }
+        },
+        {
+          "actId": "ACT_2_TWIST",
+          "beatIntent": "MISTAKE",
+          "label": "मुंबई से लंदन गुप्त उड़ानें",
+          "role": "twist",
+          "cropPreset": "closeup_left",
+          "narrationDevanagari": "ऑपरेशन इतना गोपनीय था कि मुंबई एयरपोर्ट पर एक वैन का टायर पंचर होते ही अफसरों की सांसें थम गईं। जब अख़बारों ने छपी तस्वीर दिखाई तो पूरे देश में राजनीतिक तूफ़ान मच गया।",
+          "narrationHinglish": "Operation itna gopniya tha ki Mumbai airport par ek van ka tyre puncture hote hi afsaron ki saansein tham gayin. Jab akhbaaron ne chhapi tasveer dikhai to poore desh mein rajnitik toofan mach gaya.",
+          "onScreenCaption": "टायर पंचर और गुप्त मिशन का खुलासा",
+          "onScreenCaptionHinglish": "Tyre Puncture Aur Gupt Mission Ka Khulasa",
+          "captionHighlightWords": [
+            "गोपनीय",
+            "तूफ़ान"
+          ],
+          "characters": [
+            "central_bank",
+            "indian_market"
+          ],
+          "imagePrompt": "Atmospheric 1990s monsoon night shot of a dark armored transport van parked beside an airport service gate under amber sodium mist with wet puddles reflecting runway lights, strictly zero text, no words, no letters, no logos.",
+          "secondaryImagePrompt": "Monumental overcast London Threadneedle stone central bank colonnade facade glistening after rain under cold slate gray sky, strictly zero text, no words, no letters, no logos.",
+          "shots": [
+            {
+              "slot": "A",
+              "assetType": "broll_ai",
+              "targetDurationSec": 4.0,
+              "reusePolicy": "once",
+              "subjectTag": "van_night_gate",
+              "imagePrompt": "Atmospheric 1990s monsoon night shot of a dark armored transport van parked beside an airport service gate under amber sodium mist with wet puddles reflecting runway lights, strictly zero text, no words, no letters, no logos."
+            },
+            {
+              "slot": "B",
+              "assetType": "broll_ai",
+              "targetDurationSec": 3.6,
+              "reusePolicy": "once",
+              "subjectTag": "london_stone_bank",
+              "imagePrompt": "Monumental overcast London Threadneedle stone central bank colonnade facade glistening after rain under cold slate gray sky, strictly zero text, no words, no letters, no logos."
+            },
+            {
+              "slot": "C",
+              "assetType": "ledger_canvas",
+              "targetDurationSec": 3.6,
+              "reuseGroupId": "ledger_india_bop",
+              "reusePolicy": "cap_3_with_delta",
+              "onScreenDelta": "जुलाई 1991: गुप्त उड़ानों की खबर सार्वजनिक, भारी राजनीतिक दबाव"
+            },
+            {
+              "slot": "D",
+              "assetType": "broll_ai",
+              "targetDurationSec": 3.8,
+              "reusePolicy": "once",
+              "subjectTag": "oak_parliament_hall",
+              "imagePrompt": "Moody empty dark teakwood legislative assembly chamber illuminated by angled dusty afternoon sunlight beams through tall arched windows, strictly zero text, no words, no letters, no logos."
+            }
+          ],
+          "audioCues": {
+            "bgmMood": "urgent_percussion_riser",
+            "sfxTriggers": [
+              {
+                "type": "ticker_tick",
+                "offsetSec": 0.5,
+                "gainDb": -11
+              },
+              {
+                "type": "bass_drop",
+                "offsetSec": 6.5,
+                "gainDb": -10
+              }
+            ],
+            "emphasisWords": [
+              "गोपनीय",
+              "राजनीतिक तूफ़ान"
+            ]
+          },
+          "overlays": {
+            "lowerThirds": {
+              "title": "गोपनीय हवाई मिशन",
+              "subtitle": "मुंबई से लंदन चार चुपचाप उड़ानें",
+              "sourceTag": "Bank of England Custody 1991",
+              "startSec": 1.0,
+              "durationSec": 4.5
+            }
+          }
+        },
+        {
+          "actId": "ACT_3_REVEAL",
+          "beatIntent": "COMPARE",
+          "label": "24 जुलाई 1991 का आर्थिक सुधार",
+          "role": "reveal",
+          "cropPreset": "pan_frame_right",
+          "narrationDevanagari": "इसी झटके ने 24 जुलाई 1991 के ऐतिहासिक आर्थिक सुधार को जन्म दिया। लाइसेंस राज खत्म हुआ, निजी क्षेत्र खुला और भारत ने वही आर्थिक मोड़ लिया जिसने अगले तीस सालों की विकास दर बदल दी।",
+          "narrationHinglish": "Isi jhatke ne 24 July 1991 ke aithihasik aarthik sudhar ko janm diya. Licence raj khatm hua, niji kshetra khula aur Bharat ne wahi aarthik mod liya jisne agle tees saalon ki vikas dar badal di.",
+          "onScreenCaption": "लाइसेंस राज का अंत और नया भारत",
+          "onScreenCaptionHinglish": "Licence Raj Ka Ant Aur Naya Bharat",
+          "captionHighlightWords": [
+            "1991",
+            "लाइसेंस",
+            "सुधार"
+          ],
+          "characters": [
+            "indian_market",
+            "archive_history"
+          ],
+          "imagePrompt": "Sweeping golden sunrise architectural shot of heritage Mumbai Dalal Street stone towers bathed in warm morning amber shafts over wet street cobblestones, strictly zero text, no words, no letters, no logos.",
+          "secondaryImagePrompt": "Wide dusk aerial cinematography of illuminated modern Mumbai financial glass towers beside calm dark Arabian Sea highway reflections, strictly zero text, no words, no letters, no logos.",
+          "shots": [
+            {
+              "slot": "A",
+              "assetType": "broll_ai",
+              "targetDurationSec": 4.2,
+              "reusePolicy": "once",
+              "subjectTag": "dalal_sunrise",
+              "imagePrompt": "Sweeping golden sunrise architectural shot of heritage Mumbai Dalal Street stone towers bathed in warm morning amber shafts over wet street cobblestones, strictly zero text, no words, no letters, no logos."
+            },
+            {
+              "slot": "B",
+              "assetType": "comparison_card",
+              "targetDurationSec": 3.8,
+              "reuseGroupId": "compare_1991_shift",
+              "reusePolicy": "once",
+              "onScreenDelta": "1991 से पहले: लाइसेंस राज -> 1991 के बाद: खुला बाज़ार"
+            },
+            {
+              "slot": "C",
+              "assetType": "broll_ai",
+              "targetDurationSec": 4.2,
+              "reusePolicy": "once",
+              "subjectTag": "modern_mumbai_dusk",
+              "imagePrompt": "Wide dusk aerial cinematography of illuminated modern Mumbai financial glass towers beside calm dark Arabian Sea highway reflections, strictly zero text, no words, no letters, no logos."
+            },
+            {
+              "slot": "D",
+              "assetType": "broll_ai",
+              "targetDurationSec": 3.8,
+              "reusePolicy": "once",
+              "subjectTag": "industrial_port_dawn",
+              "imagePrompt": "Expansive clean sunrise view of busy maritime port cranes beside gleaming calm sea waters signaling global trade openness, strictly zero text, no words, no letters, no logos."
+            }
+          ],
+          "audioCues": {
+            "bgmMood": "market_crash_orchestral_drop",
+            "sfxTriggers": [
+              {
+                "type": "gavel",
+                "offsetSec": 0.8,
+                "gainDb": -10
+              },
+              {
+                "type": "whoosh",
+                "offsetSec": 5.5,
+                "gainDb": -14
+              }
+            ],
+            "emphasisWords": [
+              "24 जुलाई",
+              "लाइसेंस राज"
+            ]
+          },
+          "overlays": {
+            "lowerThirds": {
+              "title": "1991 आर्थिक उदारीकरण",
+              "subtitle": "लाइसेंस राज समाप्त और बाज़ार खुला",
+              "sourceTag": "Union Budget 24 July 1991",
+              "startSec": 1.0,
+              "durationSec": 4.5
+            }
+          }
+        },
+        {
+          "actId": "ACT_3_CTA",
+          "beatIntent": "CTA",
+          "label": "दिसंबर में सोने की वापसी",
+          "role": "cta",
+          "cropPreset": "closeup_top",
+          "narrationDevanagari": "दिसंबर 1991 तक भारत ने कर्ज चुकाकर सारा सोना वापस भी ले लिया। संकट ने सिस्टम बदलने की ताकत दी। ऐसे ही सच्चे आर्थिक इतिहास के लिए फाइनेंस की फाइल्स को सब्सक्राइब करें।",
+          "narrationHinglish": "December 1991 tak Bharat ne karz chukakar saara sona wapas bhi le liya. Sankat ne system badalne ki taqat di. Aise hi sacche aarthik itihas ke liye Finance ki files ko subscribe karein.",
+          "onScreenCaption": "संकट ने बदली भारत की अर्थव्यवस्था",
+          "onScreenCaptionHinglish": "Sankat Ne Badli Bharat Ki Arthvyavastha",
+          "captionHighlightWords": [
+            "1991",
+            "सोना",
+            "सब्सक्राइब"
+          ],
+          "characters": [
+            "central_bank",
+            "indian_market",
+            "archive_history"
+          ],
+          "imagePrompt": "Editorial still life of an unmarked gleaming 24K bullion ingot resting calmly beside balanced brass scales on dark indigo slate stone, warm side glow, strictly zero text, no words, no letters, no logos.",
+          "secondaryImagePrompt": "Calm wide archival documentary library interior with tall dark walnut shelves illuminated by soft warm tungsten banker lamps, strictly zero text, no words, no letters, no logos.",
+          "shots": [
+            {
+              "slot": "A",
+              "assetType": "signature_anchor",
+              "targetDurationSec": 4.0,
+              "assetRef": "scene_1_hook_anchor",
+              "reusePolicy": "once_callback",
+              "onScreenDelta": "दिसंबर 1991: सारा गिरवी सोना वापस भारत लौटा"
+            },
+            {
+              "slot": "B",
+              "assetType": "broll_ai",
+              "targetDurationSec": 3.8,
+              "reusePolicy": "once",
+              "subjectTag": "gold_scale_still",
+              "imagePrompt": "Editorial still life of an unmarked gleaming 24K bullion ingot resting calmly beside balanced brass scales on dark indigo slate stone, warm side glow, strictly zero text, no words, no letters, no logos."
+            },
+            {
+              "slot": "C",
+              "assetType": "broll_ai",
+              "targetDurationSec": 3.6,
+              "reusePolicy": "once",
+              "subjectTag": "archival_library_calm",
+              "imagePrompt": "Calm wide archival documentary library interior with tall dark walnut shelves illuminated by soft warm tungsten banker lamps, strictly zero text, no words, no letters, no logos."
+            },
+            {
+              "slot": "D",
+              "assetType": "broll_ai",
+              "targetDurationSec": 3.6,
+              "reusePolicy": "once",
+              "subjectTag": "mumbai_calm_skyline",
+              "imagePrompt": "Serene deep indigo twilight cityscape of glowing Mumbai towers reflecting calm harbor water in clean widescreen framing, strictly zero text, no words, no letters, no logos."
+            }
+          ],
+          "audioCues": {
+            "bgmMood": "calm_editorial_resolve",
+            "sfxTriggers": [
+              {
+                "type": "paper_rustle",
+                "offsetSec": 0.5,
+                "gainDb": -14
+              },
+              {
+                "type": "whoosh",
+                "offsetSec": 7.0,
+                "gainDb": -14
+              }
+            ],
+            "emphasisWords": [
+              "दिसंबर 1991",
+              "सारा सोना"
+            ]
+          },
+          "overlays": {
+            "lowerThirds": {
+              "title": "मुख्य सबक: संकट और सुधार",
+              "subtitle": "दिसंबर 1991 में पूरा सोना वापस",
+              "sourceTag": "Finance ki files Archive",
+              "startSec": 0.8,
+              "durationSec": 4.2
+            }
+          }
+        }
+      ]
+    },
+    {
+      "hookMode": "replace_scene_1",
+      "selectedHookIndex": 0,
+      "audioBed": {
+        "targetLoudnessLufs": -14,
+        "truePeakMaxDbtp": -1.5,
+        "bgmDbUnderVoice": -26,
+        "moodArcs": {
+          "hook": "dark_tense_pulse",
+          "setup": "archival_documentary_bed",
+          "mystery": "investigative_tension_strings",
+          "twist": "escalating_percussion_sub",
+          "reveal": "dramatic_orchestral_drop",
+          "cta": "reflective_piano_resolve"
+        }
+      },
+      "assetBudgetPolicy": {
+        "targetAvgBeatSec": 3.8,
+        "distinctAssetRatio": 0.62,
+        "maxBrollReuse": 2,
+        "maxCanvasReuse": 3,
+        "minReuseGapRatio": 0.2
+      },
+      "visualStyleAnchor": "Mid-1990s London and Singapore financial thriller realism, stark crimson amber and cold slate cobalt lighting, 35mm cinema grain, moody architectural framing",
+      "documentary": {
+        "title": "1995: एक अकेले ट्रेडर ने 233 साल पुराना बैंक कैसे डुबोया",
+        "titleHinglish": "1995: Ek Akele Trader Ne 233 Saal Purana Bank Kaise Duboya",
+        "epic": "crises",
+        "pillar": "market_crashes",
+        "language": "hi",
+        "yearTag": "1995",
+        "sourceType": "investigative_report",
+        "sourceRef": "Bank of England Board of Banking Supervision Report 1995",
+        "themeId": "crisis_crimson",
+        "voiceProvider": "edge_neural_madhur",
+        "aspectRatio": "16:9",
+        "hookMood": "strange",
+        "summary": "1995 में सिंगापुर में बैठे सिर्फ 28 साल के एक ट्रेडर निक लीसन ने गुप्त खाता 88888 खोलकर 827 मिलियन पाउंड का घाटा छिपाया और ब्रिटेन के 233 साल पुराने बेयरिंग्स बैंक को मात्र एक पाउंड में बिकने पर मजबूर कर दिया।",
+        "characters": [
+          "market_crash",
+          "wall_street",
+          "archive_history"
+        ],
+        "conceptBreakdownHi": "ऑपरेशनल कंट्रोल की विफलता (Lack of Segregation of Duties): जब एक ही व्यक्ति ट्रेड भी करे और खुद ही अपने ट्रेड का बैक-ऑफिस सेटलमेंट व ऑडिट भी संभाले, तब नुकसान को अनिश्चितकाल तक छिपाया जा सकता है।",
+        "conceptBreakdownHinglish": "Operational Control Failure: Jab ek hi insaan trading desk aur back-office settlement dono control kare, tab woh asli loss ko lambe samay tak chhipa sakta hai.",
+        "realFacts": [
+          "1762 में स्थापित बेयरिंग्स बैंक 233 वर्षों तक ब्रिटेन का सबसे प्रतिष्ठित मर्चेंट बैंक रहा और नेपोलियन काल के युद्धों तक में सुरक्षित रहा।",
+          "निक लीसन ने सिंगापुर डेस्क पर एरर अकाउंट 88888 में भारी फ्यूचर्स घाटा छिपाया और दोनों फ्रंट व बैक ऑफिस पर खुद नियंत्रण रखा।",
+          "जनवरी 1995 के कोबे भूकंप से जापानी बाज़ार टूटने के बाद कुल नुकसान बढ़कर 827 मिलियन पाउंड (बैंक की पूंजी से लगभग दोगुना) हो गया।",
+          "फरवरी 1995 में दिवालिया होने पर डच समूह आईएनजी ने पूरा बेयरिंग्स बैंक मात्र 1 पाउंड के सांकेतिक मूल्य में खरीद लिया।"
+        ],
+        "thumbnailConcept": {
+          "preferredStyleId": "b08_vertical_split_50",
+          "visualScene": "Opposing dual-tone financial worlds divided down the center seam, cold blue modern skyscrapers left against blazing crimson amber empty dark oak trading floor right",
+          "imagePrompt": "Cinema widescreen key art split sharply down the center light seam, icy cobalt-blue rain-soaked skyscraper district on left contrasting fiery crimson-amber dark oak trading floor desks in shadows on right, smooth dark atmospheric bottom shadow zone for clean framing, strictly zero text, no words, no letters, no logos.",
+          "headlineHi": "233 साल का अंत",
+          "headlineHinglish": "233 Saal Ka Ant",
+          "subHookHi": "एक खाते ने बैंक डुबोया",
+          "subHookHinglish": "Ek Khate Ne Bank Duboya",
+          "emotionCue": "strange",
+          "colorScheme": "Electric steel-cobalt blue contrasting blazing crimson-amber shadows"
+        },
+        "ctaLoopLine": "बाज़ार के ऐसे ही सिस्टम फेलियर के केस स्टडी देखने के लिए फाइनेंस की फाइल्स को सब्सक्राइब करें।",
+        "ctaLoopLineHinglish": "Bazaar ke aise hi system failure case studies dekhne ke liye Finance ki files ko subscribe karein.",
+        "hashtags": [
+          "#FinanceKiFiles",
+          "#BaringsBank",
+          "#NickLeeson",
+          "#MarketCrash1995",
+          "#FinancialHistory"
+        ],
+        "youtubeTags": [
+          "Barings Bank Collapse Hindi",
+          "Nick Leeson 88888 Account Story",
+          "1 Pound Bank Sale Documentary",
+          "Financial Scandal Case Study Hindi",
+          "Finance ki files"
+        ],
+        "seoTitle": "1995: एक अकेले ट्रेडर ने 233 साल पुराना बैंक कैसे डुबोया | Finance ki files",
+        "seoTitleHinglish": "1995 Barings Bank Collapse Documentary Hindi | Finance ki files",
+        "seoDescription": "233 साल पुराने बेयरिंग्स बैंक को एक 28 साल के ट्रेडर ने गुप्त खाता 88888 के जरिए कैसे डुबो दिया और बैंक 1 पाउंड में बिका।",
+        "seoDescriptionHinglish": "233 saal purane Barings Bank ko ek 28 saal ke trader ne secret 88888 account se kaise duboya aur bank 1 pound mein bika.",
+        "chapters": [
+          "00:00 1 पाउंड में बिका 233 साल का बैंक",
+          "00:14 दोहरी चाबी की सबसे बड़ी गलती",
+          "00:29 गुप्त खाता 88888 का जाल",
+          "00:46 कोबे भूकंप और 827 मिलियन का झटका",
+          "01:04 लीवरेज और पूंजी से दोगुना घाटा",
+          "01:21 एक पाउंड की डील और सिस्टम सबक"
+        ],
+        "compliance": {
+          "financialDisclaimerHi": "अस्वीकरण: यह डॉक्यूमेंट्री केवल शैक्षणिक और ऐतिहासिक जानकारी के उद्देश्य से बनाई गई है। यह कोई वित्तीय, निवेश, कर या कानूनी सलाह नहीं है। कृपया किसी भी वित्तीय निर्णय से पहले स्वयं शोध करें या पंजीकृत वित्तीय सलाहकार से परामर्श लें।",
+          "financialDisclaimerHinglish": "Disclaimer: Yeh documentary sirf educational aur historical jankari ke liye hai — yeh koi financial, investment, tax ya legal advice nahi hai. Koi bhi financial decision lene se pehle khud research karein ya certified advisor se salah lein.",
+          "syntheticMediaDisclosure": true,
+          "alteredOrSyntheticLabel": "AI-assisted visuals and narration"
+        }
+      },
+      "hooks": [
+        {
+          "mood": "strange",
+          "label": "233 साल का साम्राज्य 1 पाउंड में",
+          "spokenDevanagari": "दो सौ तैंतीस साल पुराना ब्रिटिश बैंक, जिसने कभी नेपोलियन तक के युद्धों को झेल लिया था, फरवरी 1995 में सिर्फ एक पाउंड में बिक गया। और इसे डुबोने वाला सिर्फ एक अट्ठाईस साल का ट्रेडर था।",
+          "spokenHinglish": "Do sau taintees saal purana British bank, jisne kabhi Napoleon tak ke yuddhon ko jhel liya tha, February 1995 mein sirf ek pound mein bik gaya. Aur ise dubone wala sirf ek atthais saal ka trader tha.",
+          "onScreenText": "233 साल का बैंक और सिर्फ 1 पाउंड कीमत",
+          "onScreenTextHinglish": "233 Saal Ka Bank Aur Sirf 1 Pound Keemat",
+          "highlightWords": [
+            "1995",
+            "पाउंड",
+            "ट्रेडर"
+          ]
+        },
+        {
+          "mood": "twist",
+          "label": "फ्रंट और बैक ऑफिस की चूक",
+          "spokenDevanagari": "लंदन के हेडक्वार्टर को लगा उनका सिंगापुर मैनेजर करोड़ों का मुनाफा कमा रहा है। किसी ने यह नहीं देखा कि वह मुनाफा एक ही गुप्त खाते में दबे घाटे से छिपाया जा रहा था।",
+          "spokenHinglish": "London ke headquarter ko laga unka Singapore manager karodon ka munafa kama raha hai. Kisi ne yeh nahi dekha ki woh munafa ek hi gupt khate mein dabe ghate se chhipaya ja raha tha.",
+          "onScreenText": "मुनाफे के पीछे दबा करोड़ों का घाटा",
+          "onScreenTextHinglish": "Munafe Ke Peeche Daba Karodon Ka Ghata",
+          "highlightWords": [
+            "मुनाफा",
+            "घाटे",
+            "गुप्त"
+          ]
+        },
+        {
+          "mood": "question",
+          "label": "ऑडिट कैसे धोखा खा गया?",
+          "spokenDevanagari": "जब एक ही इंसान सौदे भी करे और उन्हीं सौदों की जांच भी खुद करे, तो कितना बड़ा बैंक तबाह हो सकता है? बेयरिंग्स बैंक इसका सबसे बड़ा प्रमाण है।",
+          "spokenHinglish": "Jab ek hi insaan saude bhi kare aur unhi saudon ki jaanch bhi khud kare, to kitna bada bank tabah ho sakta hai? Barings Bank iska sabse bada praman hai.",
+          "onScreenText": "जांच और सौदा एक ही हाथ में",
+          "onScreenTextHinglish": "Jaanch Aur Sauda Ek Hi Haath Mein",
+          "highlightWords": [
+            "सौदे",
+            "बैंक",
+            "तबाह"
+          ]
+        }
+      ],
+      "scenes": [
+        {
+          "actId": "ACT_1_HOOK",
+          "beatIntent": "SHOCK",
+          "label": "1 पाउंड में बिका 233 साल का बैंक",
+          "role": "hook",
+          "cropPreset": "pan_frame_left",
+          "narrationDevanagari": "दो सौ तैंतीस साल पुराना ब्रिटिश बैंक, जिसने कभी नेपोलियन तक के युद्धों को झेल लिया था, फरवरी 1995 में सिर्फ एक पाउंड में बिक गया। और इसे डुबोने वाला सिर्फ एक अट्ठाईस साल का ट्रेडर था।",
+          "narrationHinglish": "Do sau taintees saal purana British bank, jisne kabhi Napoleon tak ke yuddhon ko jhel liya tha, February 1995 mein sirf ek pound mein bik gaya. Aur ise dubone wala sirf ek atthais saal ka trader tha.",
+          "onScreenCaption": "233 साल का बैंक और सिर्फ 1 पाउंड कीमत",
+          "onScreenCaptionHinglish": "233 Saal Ka Bank Aur Sirf 1 Pound Keemat",
+          "captionHighlightWords": [
+            "1995",
+            "पाउंड",
+            "ट्रेडर"
+          ],
+          "characters": [
+            "market_crash",
+            "wall_street"
+          ],
+          "imagePrompt": "Moody wide twilight architectural shot of a grand neoclassical London stone merchant bank facade framed through heavy black wrought-iron gates in damp crimson and cold fog, strictly zero text, no words, no letters, no logos.",
+          "secondaryImagePrompt": "Stark overhead chiaroscuro portrait silhouette of a lone young 1990s trader jacket resting draped over an empty wooden trading pit chair under cold spotlight, strictly zero text, no words, no letters, no logos.",
+          "shots": [
+            {
+              "slot": "A",
+              "assetType": "broll_ai",
+              "targetDurationSec": 4.2,
+              "reusePolicy": "cap_2_cross_act",
+              "subjectTag": "london_barings_facade",
+              "imagePrompt": "Moody wide twilight architectural shot of a grand neoclassical London stone merchant bank facade framed through heavy black wrought-iron gates in damp crimson and cold fog, strictly zero text, no words, no letters, no logos."
+            },
+            {
+              "slot": "B",
+              "assetType": "data_card",
+              "targetDurationSec": 3.8,
+              "reuseGroupId": "card_88888_loss",
+              "reusePolicy": "cap_2_with_delta",
+              "onScreenDelta": "233 साल पुराना बैंक • अंतिम बिक्री मूल्य: £1"
+            },
+            {
+              "slot": "C",
+              "assetType": "broll_ai",
+              "targetDurationSec": 4.2,
+              "reusePolicy": "once",
+              "subjectTag": "empty_pit_jacket",
+              "imagePrompt": "Stark overhead chiaroscuro portrait silhouette of a lone young 1990s trader jacket resting draped over an empty wooden trading pit chair under cold spotlight, strictly zero text, no words, no letters, no logos."
+            },
+            {
+              "slot": "D",
+              "assetType": "broll_ai",
+              "targetDurationSec": 3.8,
+              "reusePolicy": "once",
+              "subjectTag": "singapore_dusk_towers",
+              "imagePrompt": "Mid-1990s stormy blue-crimson dusk cityscape of Singapore riverfront banking towers glistening after tropical rain, strictly zero text, no words, no letters, no logos."
+            }
+          ],
+          "audioCues": {
+            "bgmMood": "dark_tense_pulse",
+            "sfxTriggers": [
+              {
+                "type": "bass_drop",
+                "offsetSec": 0,
+                "gainDb": -10
+              },
+              {
+                "type": "ticker_tick",
+                "offsetSec": 4.5,
+                "gainDb": -12
+              }
+            ],
+            "emphasisWords": [
+              "1995",
+              "एक पाउंड"
+            ]
+          },
+          "overlays": {
+            "lowerThirds": {
+              "title": "फरवरी 1995: बेयरिंग्स संकट",
+              "subtitle": "233 साल पुराना ब्रिटिश बैंक 1 पाउंड में बिका",
+              "sourceTag": "Bank of England Report 1995",
+              "startSec": 1.0,
+              "durationSec": 4.5
+            }
+          }
+        },
+        {
+          "actId": "ACT_1_SETUP",
+          "beatIntent": "MISTAKE",
+          "label": "दोहरी चाबी की सबसे बड़ी गलती",
+          "role": "setup",
+          "cropPreset": "closeup_right",
+          "narrationDevanagari": "निक लीसन सिंगापुर फ्यूचर्स डेस्क के स्टार माने जाते थे। बैंक ने एक बुनियादी नियम तोड़ा और उन्हें ट्रेडिंग के साथ बैक-ऑफिस हिसाब जांचने की दोहरी जिम्मेदारी भी सौंप दी।",
+          "narrationHinglish": "Nick Leeson Singapore futures desk ke star maane jaate the. Bank ne ek buniyadi niyam toda aur unhein trading ke saath back-office hisab jaanchne ki dohri zimmedari bhi saunp di.",
+          "onScreenCaption": "ट्रेडिंग और हिसाब जांच एक ही हाथ में",
+          "onScreenCaptionHinglish": "Trading Aur Hisab Jaanch Ek Hi Haath Mein",
+          "captionHighlightWords": [
+            "ट्रेडिंग",
+            "दोहरी"
+          ],
+          "characters": [
+            "wall_street",
+            "archive_history"
+          ],
+          "imagePrompt": "Wide cinematic 1990s mahogany executive boardroom bathed in crimson twilight shadows with empty leather chairs around an obsidian reflection table, strictly zero text, no words, no letters, no logos.",
+          "secondaryImagePrompt": "Macro close-up of two heavy antique brass vault keys resting apart on dark cracked slate stone under sharp moody rim light, strictly zero text, no words, no letters, no logos.",
+          "shots": [
+            {
+              "slot": "A",
+              "assetType": "broll_ai",
+              "targetDurationSec": 4.0,
+              "reusePolicy": "once",
+              "subjectTag": "crimson_boardroom",
+              "imagePrompt": "Wide cinematic 1990s mahogany executive boardroom bathed in crimson twilight shadows with empty leather chairs around an obsidian reflection table, strictly zero text, no words, no letters, no logos."
+            },
+            {
+              "slot": "B",
+              "assetType": "ledger_canvas",
+              "targetDurationSec": 3.8,
+              "reuseGroupId": "ledger_barings_controls",
+              "reusePolicy": "cap_3_with_delta",
+              "onScreenDelta": "नियम उल्लंघन: फ्रंट डेस्क + बैक ऑफिस नियंत्रण एक व्यक्ति के पास"
+            },
+            {
+              "slot": "C",
+              "assetType": "broll_ai",
+              "targetDurationSec": 3.8,
+              "reusePolicy": "once",
+              "subjectTag": "brass_dual_keys",
+              "imagePrompt": "Macro close-up of two heavy antique brass vault keys resting apart on dark cracked slate stone under sharp moody rim light, strictly zero text, no words, no letters, no logos."
+            },
+            {
+              "slot": "D",
+              "assetType": "broll_ai",
+              "targetDurationSec": 3.6,
+              "reusePolicy": "once",
+              "subjectTag": "simex_exchange_hall",
+              "imagePrompt": "Dramatic empty stepped octagonal 1990s Asian financial exchange floor dimly lit after closing bell with warm overhead spot haze, strictly zero text, no words, no letters, no logos."
+            }
+          ],
+          "audioCues": {
+            "bgmMood": "archival_documentary_bed",
+            "sfxTriggers": [
+              {
+                "type": "paper_rustle",
+                "offsetSec": 0.6,
+                "gainDb": -13
+              },
+              {
+                "type": "whoosh",
+                "offsetSec": 6.0,
+                "gainDb": -14
+              }
+            ],
+            "emphasisWords": [
+              "बुनियादी नियम",
+              "दोहरी"
+            ]
+          },
+          "overlays": {
+            "lowerThirds": {
+              "title": "नियंत्रण की विफलता",
+              "subtitle": "सौदा और ऑडिट दोनों एक ही अधिकारी के पास",
+              "sourceTag": "SIMEX Audit Summary",
+              "startSec": 1.0,
+              "durationSec": 4.2
+            }
+          }
+        },
+        {
+          "actId": "ACT_2_MYSTERY",
+          "beatIntent": "MATH",
+          "label": "गुप्त खाता 88888 का जाल",
+          "role": "mystery",
+          "cropPreset": "detail_zoom",
+          "narrationDevanagari": "शुरुआती छोटी ट्रेडिंग गलतियों को छिपाने के लिए उन्होंने गुप्त खाता नंबर 88888 बनाया। लंदन को काग़ज़ों में करोड़ों का मुनाफा दिखता रहा, जबकि असल नुकसान तेजी से बढ़ रहा था।",
+          "narrationHinglish": "Shuruati chhoti trading galtiyon ko chhipane ke liye unhone gupt khata number 88888 banaya. London ko kaagazon mein karodon ka munafa dikhta raha, jabki asal nuksan tezi se badh raha tha.",
+          "onScreenCaption": "गुप्त खाते में छिपा बढ़ता घाटा",
+          "onScreenCaptionHinglish": "Gupt Khate Mein Chhipa Badhta Ghata",
+          "captionHighlightWords": [
+            "88888",
+            "मुनाफा",
+            "नुकसान"
+          ],
+          "characters": [
+            "market_crash",
+            "archive_history"
+          ],
+          "imagePrompt": "Dark archival cellar aisle lined with heavy locked iron filing cabinets receding into shadow under harsh amber tungsten ceiling cone, strictly zero text, no words, no letters, no logos.",
+          "secondaryImagePrompt": "Precision brass balance scale violently tipped down on one dark slate pan holding black iron weights against empty raised golden pan, strictly zero text, no words, no letters, no logos.",
+          "shots": [
+            {
+              "slot": "A",
+              "assetType": "broll_ai",
+              "targetDurationSec": 4.0,
+              "reusePolicy": "once",
+              "subjectTag": "iron_filing_aisle",
+              "imagePrompt": "Dark archival cellar aisle lined with heavy locked iron filing cabinets receding into shadow under harsh amber tungsten ceiling cone, strictly zero text, no words, no letters, no logos."
+            },
+            {
+              "slot": "B",
+              "assetType": "broll_ai",
+              "targetDurationSec": 4.0,
+              "reusePolicy": "once",
+              "subjectTag": "tipped_brass_scale",
+              "imagePrompt": "Precision brass balance scale violently tipped down on one dark slate pan holding black iron weights against empty raised golden pan, strictly zero text, no words, no letters, no logos."
+            },
+            {
+              "slot": "C",
+              "assetType": "broll_ai",
+              "targetDurationSec": 3.8,
+              "reusePolicy": "once",
+              "subjectTag": "red_light_corridor",
+              "imagePrompt": "Empty shadowed bank compliance corridor bathed in dim emergency crimson lamp reflection on polished terrazzo stone floor, strictly zero text, no words, no letters, no logos."
+            },
+            {
+              "slot": "D",
+              "assetType": "data_card",
+              "targetDurationSec": 3.8,
+              "reuseGroupId": "card_88888_loss",
+              "reusePolicy": "cap_2_with_delta",
+              "onScreenDelta": "गुप्त खाता 88888: बैंक की पूंजी £440M से भी आगे निकला जोखिम"
+            }
+          ],
+          "audioCues": {
+            "bgmMood": "investigative_tension_strings",
+            "sfxTriggers": [
+              {
+                "type": "ticker_tick",
+                "offsetSec": 0.8,
+                "gainDb": -11
+              },
+              {
+                "type": "bass_drop",
+                "offsetSec": 7.0,
+                "gainDb": -10
+              }
+            ],
+            "emphasisWords": [
+              "88888",
+              "मुनाफा",
+              "नुकसान"
+            ]
+          },
+          "overlays": {
+            "lowerThirds": {
+              "title": "गुप्त एरर अकाउंट 88888",
+              "subtitle": "कागज़ों में मुनाफा, अंदर करोड़ों का घाटा",
+              "sourceTag": "Board of Banking Supervision",
+              "startSec": 0.9,
+              "durationSec": 4.5
+            },
+            "dataGraphic": {
+              "type": "leverage_math",
+              "title": "खाता 88888 बनाम बैंक पूंजी (£M)",
+              "unit": "£M",
+              "highlightNote": "असली घाटा बैंक की कुल पूंजी से दोगुना",
+              "durationSec": 5.5,
+              "dataPoints": [
+                {
+                  "label": "बैंक पूंजी",
+                  "value": 440
+                },
+                {
+                  "label": "असली घाटा",
+                  "value": 827
+                }
+              ]
+            }
+          }
+        },
+        {
+          "actId": "ACT_2_TWIST",
+          "beatIntent": "SHOCK",
+          "label": "कोबे भूकंप और 827 मिलियन का झटका",
+          "role": "twist",
+          "cropPreset": "closeup_top",
+          "narrationDevanagari": "जनवरी 1995 में जापान के कोबे शहर में भयानक भूकंप आया और निक्केई इंडेक्स तेजी से धराशायी हो गया। नुकसान बचाने के लिए लगाए गए और बड़े दांव उलटे पड़ गए तथा घाटा 827 मिलियन पाउंड पहुंचा।",
+          "narrationHinglish": "January 1995 mein Japan ke Kobe shehar mein bhayanak bhukamp aaya aur Nikkei index tezi se dharashayi ho gaya. Nuksan bachane ke liye lagaye gaye aur bade daav ulte pad gaye tatha ghata 827 million pound pahuncha.",
+          "onScreenCaption": "कोबे भूकंप के बाद 827 मिलियन घाटा",
+          "onScreenCaptionHinglish": "Kobe Bhukamp Ke Baad 827 Million Ghata",
+          "captionHighlightWords": [
+            "भूकंप",
+            "827",
+            "धराशायी"
+          ],
+          "characters": [
+            "market_crash",
+            "wall_street"
+          ],
+          "imagePrompt": "Dramatic wide storm night shot of shattered asphalt concrete and dark fractured harbor pier mist in winter 1995 Japan twilight under cold slate sky, strictly zero text, no words, no letters, no logos.",
+          "secondaryImagePrompt": "Macro cinematic dark obsidian glass fracture radiating outward from a single impact point lit by blazing crimson edge light, strictly zero text, no words, no letters, no logos.",
+          "shots": [
+            {
+              "slot": "A",
+              "assetType": "broll_ai",
+              "targetDurationSec": 4.2,
+              "reusePolicy": "once",
+              "subjectTag": "kobe_fractured_pier",
+              "imagePrompt": "Dramatic wide storm night shot of shattered asphalt concrete and dark fractured harbor pier mist in winter 1995 Japan twilight under cold slate sky, strictly zero text, no words, no letters, no logos."
+            },
+            {
+              "slot": "B",
+              "assetType": "broll_ai",
+              "targetDurationSec": 4.0,
+              "reusePolicy": "once",
+              "subjectTag": "obsidian_glass_crack",
+              "imagePrompt": "Macro cinematic dark obsidian glass fracture radiating outward from a single impact point lit by blazing crimson edge light, strictly zero text, no words, no letters, no logos."
+            },
+            {
+              "slot": "C",
+              "assetType": "ledger_canvas",
+              "targetDurationSec": 3.8,
+              "reuseGroupId": "ledger_barings_controls",
+              "reusePolicy": "cap_3_with_delta",
+              "onScreenDelta": "जनवरी -> फरवरी 1995: घाटा £208M से बढ़कर £827M पहुंचा"
+            },
+            {
+              "slot": "D",
+              "assetType": "broll_ai",
+              "targetDurationSec": 4.0,
+              "reusePolicy": "once",
+              "subjectTag": "abandoned_desk_crimson",
+              "imagePrompt": "Quiet deserted dark wooden trading desk strewn with tangled crumpled ticker ribbons in deep crimson side shadow, strictly zero text, no words, no letters, no logos."
+            }
+          ],
+          "audioCues": {
+            "bgmMood": "escalating_percussion_sub",
+            "sfxTriggers": [
+              {
+                "type": "bass_drop",
+                "offsetSec": 0.5,
+                "gainDb": -9
+              },
+              {
+                "type": "gavel",
+                "offsetSec": 6.5,
+                "gainDb": -11
+              }
+            ],
+            "emphasisWords": [
+              "कोबे",
+              "827 मिलियन"
+            ]
+          },
+          "overlays": {
+            "lowerThirds": {
+              "title": "17 जनवरी 1995: कोबे भूकंप",
+              "subtitle": "जापानी बाज़ार गिरा, लीवरेज दांव उलटे पड़े",
+              "sourceTag": "SIMEX & Bank of England",
+              "startSec": 0.9,
+              "durationSec": 4.5
+            },
+            "dataGraphic": {
+              "type": "bar_compare",
+              "title": "गुप्त घाटे में विस्फोट (£M)",
+              "unit": "£M",
+              "highlightNote": "कुछ हफ्तों में घाटा लगभग 4 गुना बढ़ा",
+              "durationSec": 5.2,
+              "dataPoints": [
+                {
+                  "label": "दिसंबर 94",
+                  "value": 208
+                },
+                {
+                  "label": "फरवरी 95",
+                  "value": 827
+                }
+              ]
+            }
+          }
+        },
+        {
+          "actId": "ACT_3_REVEAL",
+          "beatIntent": "COMPARE",
+          "label": "लीवरेज और पूंजी से दोगुना घाटा",
+          "role": "reveal",
+          "cropPreset": "full",
+          "narrationDevanagari": "जब तक लंदन मुख्यालय को सच्चाई पता चली, तब तक 827 मिलियन पाउंड का घाटा बैंक की पूरी 440 मिलियन पाउंड पूंजी से करीब दोगुना हो चुका था और बैंक दिवालिया घोषित हो गया।",
+          "narrationHinglish": "Jab tak London mukhyalay ko sacchai pata chali, tab tak 827 million pound ka ghata bank ki poori 440 million pound poonji se kareeb doguna ho chuka tha aur bank diwaliya ghoshit ho gaya.",
+          "onScreenCaption": "पूंजी से दोगुना घाटा और दिवालियापन",
+          "onScreenCaptionHinglish": "Poonji Se Doguna Ghata Aur Diwaliyapan",
+          "captionHighlightWords": [
+            "440",
+            "827",
+            "दिवालिया"
+          ],
+          "characters": [
+            "market_crash",
+            "wall_street"
+          ],
+          "imagePrompt": "Dark obsidian chess king piece toppled beside upright ivory pawns under cold blue rain light on wet black marble floor, strictly zero text, no words, no letters, no logos.",
+          "secondaryImagePrompt": "Rain-streaked tall frosted glass window overlooking London financial towers fading into deep stormy twilight indigo fog, strictly zero text, no words, no letters, no logos.",
+          "shots": [
+            {
+              "slot": "A",
+              "assetType": "broll_ai",
+              "targetDurationSec": 4.2,
+              "reusePolicy": "once",
+              "subjectTag": "toppled_chess_king",
+              "imagePrompt": "Dark obsidian chess king piece toppled beside upright ivory pawns under cold blue rain light on wet black marble floor, strictly zero text, no words, no letters, no logos."
+            },
+            {
+              "slot": "B",
+              "assetType": "comparison_card",
+              "targetDurationSec": 3.8,
+              "reuseGroupId": "compare_barings_insolvency",
+              "reusePolicy": "once",
+              "onScreenDelta": "बैंक की कुल पूंजी: £440M बनाम कुल घाटा: £827M (दिवालिया)"
+            },
+            {
+              "slot": "C",
+              "assetType": "broll_ai",
+              "targetDurationSec": 4.2,
+              "reusePolicy": "once",
+              "subjectTag": "rainy_london_window",
+              "imagePrompt": "Rain-streaked tall frosted glass window overlooking London financial towers fading into deep stormy twilight indigo fog, strictly zero text, no words, no letters, no logos."
+            },
+            {
+              "slot": "D",
+              "assetType": "broll_ai",
+              "targetDurationSec": 3.8,
+              "reusePolicy": "once",
+              "subjectTag": "vault_corridor_closed",
+              "imagePrompt": "Heavy dark steel bank vault shutter standing sealed down an empty shadowed marble corridor under dim overhead lights, strictly zero text, no words, no letters, no logos."
+            }
+          ],
+          "audioCues": {
+            "bgmMood": "dramatic_orchestral_drop",
+            "sfxTriggers": [
+              {
+                "type": "gavel",
+                "offsetSec": 0.7,
+                "gainDb": -10
+              },
+              {
+                "type": "paper_rustle",
+                "offsetSec": 5.5,
+                "gainDb": -13
+              }
+            ],
+            "emphasisWords": [
+              "440 मिलियन",
+              "दिवालिया"
+            ]
+          },
+          "overlays": {
+            "lowerThirds": {
+              "title": "दिवालियापन की घोषणा",
+              "subtitle": "कुल नुकसान पूंजी से लगभग दोगुना",
+              "sourceTag": "February 26, 1995 Administration",
+              "startSec": 1.0,
+              "durationSec": 4.5
+            }
+          }
+        },
+        {
+          "actId": "ACT_3_CTA",
+          "beatIntent": "CTA",
+          "label": "एक पाउंड की डील और सिस्टम सबक",
+          "role": "cta",
+          "cropPreset": "closeup_center",
+          "narrationDevanagari": "एक हफ्ते के भीतर डच समूह आईएनजी ने 233 साल पुराने बेयरिंग्स बैंक को मात्र एक पाउंड में खरीद लिया। कमज़ोर ऑडिट सबसे बड़े साम्राज्य को डुबो देता है। ऐसे ही सच्चे वित्तीय विश्लेषण के लिए सब्सक्राइब करें।",
+          "narrationHinglish": "Ek hafte ke bhitar Dutch group ING ne 233 saal purane Barings Bank ko maatra ek pound mein kharid liya. Kamzor audit sabse bade samrajya ko dubo deta hai. Aise hi sacche vittiya vishleshan ke liye subscribe karein.",
+          "onScreenCaption": "कमज़ोर ऑडिट ने 233 साल का बैंक डुबोया",
+          "onScreenCaptionHinglish": "Kamzor Audit Ne 233 Saal Ka Bank Duboya",
+          "captionHighlightWords": [
+            "पाउंड",
+            "ऑडिट",
+            "सब्सक्राइब"
+          ],
+          "characters": [
+            "market_crash",
+            "wall_street",
+            "archive_history"
+          ],
+          "imagePrompt": "Minimalist still life of a single matte wooden gavel resting beside a dark closed leather volume on deep charcoal slate table under soft warm spotlight, strictly zero text, no words, no letters, no logos.",
+          "secondaryImagePrompt": "Wide serene twilight view across calm London Thames stone bridges and financial glass towers fading into clear midnight slate horizon, strictly zero text, no words, no letters, no logos.",
+          "shots": [
+            {
+              "slot": "A",
+              "assetType": "signature_anchor",
+              "targetDurationSec": 4.0,
+              "assetRef": "scene_1_hook_anchor",
+              "reusePolicy": "once_callback",
+              "onScreenDelta": "परिणाम: पूरा 233 साल पुराना बैंक सिर्फ 1 पाउंड में बिका"
+            },
+            {
+              "slot": "B",
+              "assetType": "broll_ai",
+              "targetDurationSec": 3.8,
+              "reusePolicy": "once",
+              "subjectTag": "wooden_gavel_still",
+              "imagePrompt": "Minimalist still life of a single matte wooden gavel resting beside a dark closed leather volume on deep charcoal slate table under soft warm spotlight, strictly zero text, no words, no letters, no logos."
+            },
+            {
+              "slot": "C",
+              "assetType": "broll_ai",
+              "targetDurationSec": 3.6,
+              "reusePolicy": "once",
+              "subjectTag": "thames_twilight",
+              "imagePrompt": "Wide serene twilight view across calm London Thames stone bridges and financial glass towers fading into clear midnight slate horizon, strictly zero text, no words, no letters, no logos."
+            },
+            {
+              "slot": "D",
+              "assetType": "broll_ai",
+              "targetDurationSec": 3.6,
+              "reusePolicy": "once",
+              "subjectTag": "calm_archive_desk",
+              "imagePrompt": "Warm editorial dark oak study interior with quiet brass table lamp illuminating clean dark slate surface, strictly zero text, no words, no letters, no logos."
+            }
+          ],
+          "audioCues": {
+            "bgmMood": "reflective_piano_resolve",
+            "sfxTriggers": [
+              {
+                "type": "whoosh",
+                "offsetSec": 0.5,
+                "gainDb": -14
+              },
+              {
+                "type": "gavel",
+                "offsetSec": 6.0,
+                "gainDb": -12
+              }
+            ],
+            "emphasisWords": [
+              "एक पाउंड",
+              "ऑडिट"
+            ]
+          },
+          "overlays": {
+            "lowerThirds": {
+              "title": "सबक: रिस्क कंट्रोल और ऑडिट",
+              "subtitle": "मार्च 1995 में मात्र 1 पाउंड में अधिग्रहण",
+              "sourceTag": "Finance ki files Case Archive",
+              "startSec": 0.8,
+              "durationSec": 4.2
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
